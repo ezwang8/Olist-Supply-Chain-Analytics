@@ -165,7 +165,7 @@ Loads the nine Olist tables into DuckDB and checks table structure, date coverag
 
 Builds zero-filled weekly demand by category, with variability statistics, ABC classification, and the analysis set used by later notebooks.
 
-**`results/`**
+**`notebooks/results/`**
 
 Small summary tables produced by notebook 02: `weekly_category.csv` (units per category per week), `category_stats.csv` (mean, standard deviation, CV, and zero weeks for the full and steady periods), `abc_classes.csv`, and `analysis_set.csv`.
 
