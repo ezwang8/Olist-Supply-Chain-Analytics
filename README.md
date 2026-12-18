@@ -52,7 +52,7 @@ This project uses the [Brazilian E-Commerce Public Dataset by Olist](https://www
 | pandas | Query results and light data handling |
 | Matplotlib | Visualization |
 | kagglehub | Dataset download |
-| Google Colab | Execution environment |
+| JupyterLab | Execution environment |
 | Git and GitHub | Version control and project documentation |
 
 ## Analytical Rules
